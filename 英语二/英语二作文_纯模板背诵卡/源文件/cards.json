@@ -1,0 +1,980 @@
+[
+  {
+    "id": "S01-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜邀请＋介绍活动｜邀请参加活动并担任角色",
+    "back": "【主办方】 is preparing 【活动】, and we would love to have you join us as 【受邀角色】."
+  },
+  {
+    "id": "S01-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜邀请＋介绍活动｜说明邀请对方的理由",
+    "back": "Your experience in 【专业领域】 would add a useful perspective."
+  },
+  {
+    "id": "S01-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜邀请＋介绍活动｜交代时间地点",
+    "back": "We will meet at 【地点】 on 【日期】 at 【时间】."
+  },
+  {
+    "id": "S01-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜邀请＋介绍活动｜介绍活动内容",
+    "back": "Participants will 【活动一】 and 【活动二】."
+  },
+  {
+    "id": "S01-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜邀请＋介绍活动｜邀请发言并照顾对方时间",
+    "back": "A short talk from you about 【发言主题】 would fit the program well. We can arrange the talk around your availability."
+  },
+  {
+    "id": "S01-F06",
+    "group": "小作文功能句",
+    "front": "小作文｜邀请＋介绍活动｜请求回复并提供后续帮助",
+    "back": "Could you tell me by 【回复期限】 whether you can attend? I can then send you 【后续材料】 and discuss 【所需协助】."
+  },
+  {
+    "id": "S01-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜邀请＋介绍活动｜整篇模板",
+    "back": "Dear 【称呼】,\n\n【主办方】 is preparing 【活动】, and we would love to have you join us as 【受邀角色】. Your experience in 【专业领域】 would add a useful perspective.\n\nWe will meet at 【地点】 on 【日期】 at 【时间】. Participants will 【活动一】 and 【活动二】. A short talk from you about 【发言主题】 would fit the program well. We can arrange the talk around your availability.\n\nCould you tell me by 【回复期限】 whether you can attend? I can then send you 【后续材料】 and discuss 【所需协助】.\n\nYours sincerely,\n【题干指定署名】"
+  },
+  {
+    "id": "S02-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜接受邀请＋介绍发言内容｜明确接受邀请",
+    "back": "The invitation to speak about 【讲座主题】 sounds excellent, and I can attend the session on 【日期】."
+  },
+  {
+    "id": "S02-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜接受邀请＋介绍发言内容｜表达愿意分享",
+    "back": "I would be pleased to share some practical ideas with 【听众】."
+  },
+  {
+    "id": "S02-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜接受邀请＋介绍发言内容｜介绍发言的三个环节",
+    "back": "My talk will begin with 【要点一】. I will then discuss 【要点二】. To finish, I plan to 【最后环节】."
+  },
+  {
+    "id": "S02-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜接受邀请＋介绍发言内容｜说明发言与听众的联系",
+    "back": "This should keep the session closely connected to their own experience."
+  },
+  {
+    "id": "S02-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜接受邀请＋介绍发言内容｜确认设备需求",
+    "back": "Could you confirm the availability of 【所需设备】? That will help me decide how to present 【展示内容】 clearly."
+  },
+  {
+    "id": "S02-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜接受邀请＋介绍发言内容｜整篇模板",
+    "back": "Dear 【称呼】,\n\nThe invitation to speak about 【讲座主题】 sounds excellent, and I can attend the session on 【日期】. I would be pleased to share some practical ideas with 【听众】.\n\nMy talk will begin with 【要点一】. I will then discuss 【要点二】. To finish, I plan to 【最后环节】. This should keep the session closely connected to their own experience.\n\nCould you confirm the availability of 【所需设备】? That will help me decide how to present 【展示内容】 clearly.\n\nYours sincerely,\n【题干指定署名】"
+  },
+  {
+    "id": "S03-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜婉拒邀请＋替代安排｜回应并婉拒邀请",
+    "back": "The 【受邀活动】 you described sounds enjoyable. Unfortunately, I cannot join you 【时间】 because 【原因】."
+  },
+  {
+    "id": "S03-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜婉拒邀请＋替代安排｜体谅对方的安排",
+    "back": "I know you have already spent time arranging 【已安排事项】, so I wanted to tell you early."
+  },
+  {
+    "id": "S03-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜婉拒邀请＋替代安排｜提出下一次参加",
+    "back": "If another 【活动】 is planned for 【替代时间】, I would gladly join you."
+  },
+  {
+    "id": "S03-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜婉拒邀请＋替代安排｜提供其他帮助",
+    "back": "For this event, I can still help 【可提供的帮助】."
+  },
+  {
+    "id": "S03-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜婉拒邀请＋替代安排｜祝愿并保持联系",
+    "back": "I hope the group has 【祝愿】. Please send me 【后续分享内容】 when you have time."
+  },
+  {
+    "id": "S03-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜婉拒邀请＋替代安排｜整篇模板",
+    "back": "Dear 【称呼】,\n\nThe 【受邀活动】 you described sounds enjoyable. Unfortunately, I cannot join you 【时间】 because 【原因】.\n\nI know you have already spent time arranging 【已安排事项】, so I wanted to tell you early. If another 【活动】 is planned for 【替代时间】, I would gladly join you. For this event, I can still help 【可提供的帮助】.\n\nI hope the group has 【祝愿】. Please send me 【后续分享内容】 when you have time.\n\nBest wishes,\n【题干指定署名】"
+  },
+  {
+    "id": "S04-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜回应祝贺＋提供建议｜回应祝贺并提出建议",
+    "back": "Your kind words about 【祝贺事由】 meant a lot to me. As for 【建议主题】, I think 【核心建议】."
+  },
+  {
+    "id": "S04-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜回应祝贺＋提供建议｜给出第一步操作",
+    "back": "Begin by 【第一步行动】 before 【下一步行动】."
+  },
+  {
+    "id": "S04-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜回应祝贺＋提供建议｜给出操作并说明作用",
+    "back": "Then 【第二步行动】, which will help you 【预期作用】."
+  },
+  {
+    "id": "S04-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜回应祝贺＋提供建议｜安排核对与反馈",
+    "back": "Afterwards, check whether 【需要核对的内容】. Keeping a record of 【练习内容】 will make recurring problems easier to notice."
+  },
+  {
+    "id": "S04-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜回应祝贺＋提供建议｜提供后续协助",
+    "back": "If you send me 【练习材料】, we can discuss a specific difficulty together. A small, regular task should be easier to maintain."
+  },
+  {
+    "id": "S04-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜回应祝贺＋提供建议｜整篇模板",
+    "back": "Dear 【称呼】,\n\nYour kind words about 【祝贺事由】 meant a lot to me. As for 【建议主题】, I think 【核心建议】.\n\nBegin by 【第一步行动】 before 【下一步行动】. Then 【第二步行动】, which will help you 【预期作用】. Afterwards, check whether 【需要核对的内容】. Keeping a record of 【练习内容】 will make recurring problems easier to notice.\n\nIf you send me 【练习材料】, we can discuss a specific difficulty together. A small, regular task should be easier to maintain.\n\nBest wishes,\n【题干指定署名】"
+  },
+  {
+    "id": "S05-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜推荐选择＋说明理由｜明确推荐二选一",
+    "back": "For the kind of 【需求】 you have in mind, I would choose 【推荐项】 over 【另一选项】."
+  },
+  {
+    "id": "S05-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜推荐选择＋说明理由｜对应对方兴趣",
+    "back": "You said you wanted to 【对方目标】, and 【推荐对象】 fits that interest closely."
+  },
+  {
+    "id": "S05-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜推荐选择＋说明理由｜说明具体特色",
+    "back": "You can 【特色活动一】 and then 【特色活动二】."
+  },
+  {
+    "id": "S05-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜推荐选择＋说明理由｜解释特色带来的收获",
+    "back": "This gives you a chance to 【实际收获】, even if 【现实限制】."
+  },
+  {
+    "id": "S05-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜推荐选择＋说明理由｜给出第二个理由",
+    "back": "Another advantage is 【第二个优点】, which would allow you to 【进一步收获】."
+  },
+  {
+    "id": "S05-F06",
+    "group": "小作文功能句",
+    "front": "小作文｜推荐选择＋说明理由｜补充提醒与协助",
+    "back": "Remember to 【实用提醒】. I can help you check 【所需信息】 if you decide to 【决定的行动】."
+  },
+  {
+    "id": "S05-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜推荐选择＋说明理由｜整篇模板",
+    "back": "Dear 【称呼】,\n\nFor the kind of 【需求】 you have in mind, I would choose 【推荐项】 over 【另一选项】. You said you wanted to 【对方目标】, and 【推荐对象】 fits that interest closely.\n\nYou can 【特色活动一】 and then 【特色活动二】. This gives you a chance to 【实际收获】, even if 【现实限制】. Another advantage is 【第二个优点】, which would allow you to 【进一步收获】.\n\nRemember to 【实用提醒】. I can help you check 【所需信息】 if you decide to 【决定的行动】.\n\nBest wishes,\n【题干指定署名】"
+  },
+  {
+    "id": "S06-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜道歉＋具体补救｜承认失误并致歉",
+    "back": "I have just discovered that 【失误情况】. I should have 【本应完成的动作】, and I am sorry that you now have to 【承担的影响】."
+  },
+  {
+    "id": "S06-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜道歉＋具体补救｜简述原因",
+    "back": "This happened because 【具体原因】."
+  },
+  {
+    "id": "S06-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜道歉＋具体补救｜提出补救方案",
+    "back": "To put this right, I will 【补救行动】 by 【完成时间】 and cover 【相关费用】 myself."
+  },
+  {
+    "id": "S06-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜道歉＋具体补救｜确认补救所需信息",
+    "back": "Could you confirm 【所需信息】 before I arrange 【后续事项】?"
+  },
+  {
+    "id": "S06-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜道歉＋具体补救｜承诺告知进展",
+    "back": "Once 【完成条件】, I will send you 【进展凭证】. I realize that the delay may affect your work and will 【履行承诺】."
+  },
+  {
+    "id": "S06-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜道歉＋具体补救｜整篇模板",
+    "back": "Dear 【称呼】,\n\nI have just discovered that 【失误情况】. I should have 【本应完成的动作】, and I am sorry that you now have to 【承担的影响】.\n\nThis happened because 【具体原因】. To put this right, I will 【补救行动】 by 【完成时间】 and cover 【相关费用】 myself. Could you confirm 【所需信息】 before I arrange 【后续事项】?\n\nOnce 【完成条件】, I will send you 【进展凭证】. I realize that the delay may affect your work and will 【履行承诺】.\n\nYours sincerely,\n【题干指定署名】"
+  },
+  {
+    "id": "S07-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜感谢分享＋询问细节｜感谢分享并具体欣赏",
+    "back": "Many thanks for sharing 【分享内容】. I especially enjoyed 【具体细节】."
+  },
+  {
+    "id": "S07-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜感谢分享＋询问细节｜说明具体感受",
+    "back": "Seeing 【画面或行为】 made me feel 【感受】."
+  },
+  {
+    "id": "S07-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜感谢分享＋询问细节｜说明询问的目的",
+    "back": "I would like to understand how 【想了解的事项】, because 【询问原因】."
+  },
+  {
+    "id": "S07-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜感谢分享＋询问细节｜提出两个具体问题",
+    "back": "How did you 【问题一】? I am also curious about 【问题二】."
+  },
+  {
+    "id": "S07-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜感谢分享＋询问细节｜说明细节的用途",
+    "back": "These details would help us 【实际用途】."
+  },
+  {
+    "id": "S07-F06",
+    "group": "小作文功能句",
+    "front": "小作文｜感谢分享＋询问细节｜请求材料并安排后续交流",
+    "back": "If you have 【相关材料】, could you share it with me? I would love to show you 【后续交流内容】."
+  },
+  {
+    "id": "S07-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜感谢分享＋询问细节｜整篇模板",
+    "back": "Dear 【称呼】,\n\nMany thanks for sharing 【分享内容】. I especially enjoyed 【具体细节】. Seeing 【画面或行为】 made me feel 【感受】.\n\nI would like to understand how 【想了解的事项】, because 【询问原因】. How did you 【问题一】? I am also curious about 【问题二】. These details would help us 【实际用途】.\n\nIf you have 【相关材料】, could you share it with me? I would love to show you 【后续交流内容】.\n\nBest wishes,\n【题干指定署名】"
+  },
+  {
+    "id": "S08-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜投诉＋解决要求｜报告产品问题",
+    "back": "The 【产品】 delivered 【收货时间】 does not work reliably. It 【可观察的故障】."
+  },
+  {
+    "id": "S08-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜投诉＋解决要求｜交代已尝试的检查",
+    "back": "I have checked 【检查项目】 and tried 【其他办法】, but the problem remains."
+  },
+  {
+    "id": "S08-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜投诉＋解决要求｜说明故障影响",
+    "back": "I bought it for 【预定用途】, so this fault makes it unusable for its intended purpose."
+  },
+  {
+    "id": "S08-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜投诉＋解决要求｜提出解决要求",
+    "back": "Please arrange 【解决方案】 and explain how I should 【配合步骤】."
+  },
+  {
+    "id": "S08-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜投诉＋解决要求｜提出费用诉求",
+    "back": "As the problem appeared immediately after delivery, I also ask that your store 【费用处理要求】."
+  },
+  {
+    "id": "S08-F06",
+    "group": "小作文功能句",
+    "front": "小作文｜投诉＋解决要求｜提供订单信息并请求回复",
+    "back": "My order number is 【订单号】. Please confirm the next steps within 【回复期限】 so that I can 【后续行动】."
+  },
+  {
+    "id": "S08-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜投诉＋解决要求｜整篇模板",
+    "back": "Dear 【称呼】,\n\nThe 【产品】 delivered 【收货时间】 does not work reliably. It 【可观察的故障】. I have checked 【检查项目】 and tried 【其他办法】, but the problem remains.\n\nI bought it for 【预定用途】, so this fault makes it unusable for its intended purpose. Please arrange 【解决方案】 and explain how I should 【配合步骤】. As the problem appeared immediately after delivery, I also ask that your store 【费用处理要求】.\n\nMy order number is 【订单号】. Please confirm the next steps within 【回复期限】 so that I can 【后续行动】.\n\nYours sincerely,\n【题干指定署名】"
+  },
+  {
+    "id": "S09-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜咨询资格＋确认要求｜说明咨询项目",
+    "back": "The 【项目】 advertised on 【渠道】 interests me, particularly 【吸引之处】. Before making an application, I need to clarify two points about the requirements."
+  },
+  {
+    "id": "S09-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜咨询资格＋确认要求｜询问资格",
+    "back": "Does the 【项目】 accept 【申请人类型】?"
+  },
+  {
+    "id": "S09-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜咨询资格＋确认要求｜说明自身情况",
+    "back": "I have little experience with 【欠缺经验的方面】, but I am willing to complete some preparation beforehand."
+  },
+  {
+    "id": "S09-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜咨询资格＋确认要求｜询问第二项要求",
+    "back": "I would also like to know whether 【需要确认的安排】. This will affect 【受到影响的事项】."
+  },
+  {
+    "id": "S09-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜咨询资格＋确认要求｜请求资料并说明用途",
+    "back": "Could you send me the relevant guidance or direct me to a page that explains these matters? Your advice would help me decide whether to 【下一步行动】."
+  },
+  {
+    "id": "S09-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜咨询资格＋确认要求｜整篇模板",
+    "back": "Dear 【称呼】,\n\nThe 【项目】 advertised on 【渠道】 interests me, particularly 【吸引之处】. Before making an application, I need to clarify two points about the requirements.\n\nDoes the 【项目】 accept 【申请人类型】? I have little experience with 【欠缺经验的方面】, but I am willing to complete some preparation beforehand. I would also like to know whether 【需要确认的安排】. This will affect 【受到影响的事项】.\n\nCould you send me the relevant guidance or direct me to a page that explains these matters? Your advice would help me decide whether to 【下一步行动】.\n\nYours sincerely,\n【题干指定署名】"
+  },
+  {
+    "id": "S10-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜请求帮助＋说明工作量｜交代项目与求助事项",
+    "back": "I am preparing a student project about 【项目主题】 and need some advice on 【求助事项】."
+  },
+  {
+    "id": "S10-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜请求帮助＋说明工作量｜说明与对方的联系",
+    "back": "Your 【课程或建议】 gave me the idea for this project."
+  },
+  {
+    "id": "S10-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜请求帮助＋说明工作量｜提出具体请求",
+    "back": "Would you be able to 【请求的行动】 before we begin 【下一步工作】?"
+  },
+  {
+    "id": "S10-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜请求帮助＋说明工作量｜说明反馈重点",
+    "back": "I particularly need to know whether 【重点一】 and whether 【重点二】."
+  },
+  {
+    "id": "S10-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜请求帮助＋说明工作量｜限定工作量与发送时间",
+    "back": "The draft contains 【材料规模】, so I hope the review would take only a short time. I can send it at a time convenient for you."
+  },
+  {
+    "id": "S10-F06",
+    "group": "小作文功能句",
+    "front": "小作文｜请求帮助＋说明工作量｜给出灵活时间安排",
+    "back": "We hope to begin 【计划时间】, but I can adjust the schedule around your availability. Any brief comments would help us 【预期作用】."
+  },
+  {
+    "id": "S10-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜请求帮助＋说明工作量｜整篇模板",
+    "back": "Dear 【称呼】,\n\nI am preparing a student project about 【项目主题】 and need some advice on 【求助事项】. Your 【课程或建议】 gave me the idea for this project.\n\nWould you be able to 【请求的行动】 before we begin 【下一步工作】? I particularly need to know whether 【重点一】 and whether 【重点二】. The draft contains 【材料规模】, so I hope the review would take only a short time. I can send it at a time convenient for you.\n\nWe hope to begin 【计划时间】, but I can adjust the schedule around your availability. Any brief comments would help us 【预期作用】.\n\nYours sincerely,\n【题干指定署名】"
+  },
+  {
+    "id": "S11-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜申请岗位＋说明资格｜提出岗位申请",
+    "back": "Please consider my application for the 【岗位】 at 【机构或活动】. I am 【身份】 and can 【相关能力】."
+  },
+  {
+    "id": "S11-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜申请岗位＋说明资格｜介绍相关经验",
+    "back": "Last term, I 【相关经历】. That experience taught me to 【获得的能力】."
+  },
+  {
+    "id": "S11-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜申请岗位＋说明资格｜说明可以承担的职责",
+    "back": "For 【活动或项目】, I could 【具体职责】. I am available for 【可参加的环节】."
+  },
+  {
+    "id": "S11-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜申请岗位＋说明资格｜表达愿意接受选拔",
+    "back": "I would welcome 【面试或试做任务】 if that helps your selection. My contact details are included in 【联系方式载体】."
+  },
+  {
+    "id": "S11-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜申请岗位＋说明资格｜整篇模板",
+    "back": "Dear 【称呼】,\n\nPlease consider my application for the 【岗位】 at 【机构或活动】. I am 【身份】 and can 【相关能力】.\n\nLast term, I 【相关经历】. That experience taught me to 【获得的能力】. For 【活动或项目】, I could 【具体职责】. I am available for 【可参加的环节】.\n\nI would welcome 【面试或试做任务】 if that helps your selection. My contact details are included in 【联系方式载体】.\n\nYours sincerely,\n【题干指定署名】"
+  },
+  {
+    "id": "S12-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜辞职＋感谢与交接｜明确离职及时间",
+    "back": "I need to leave 【岗位】, with my final working day proposed as 【离职日期】. This is because 【具体原因】."
+  },
+  {
+    "id": "S12-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜辞职＋感谢与交接｜感谢工作收获",
+    "back": "Working with 【团队】 has taught me how to 【工作收获】. I am grateful for the patient guidance I have received."
+  },
+  {
+    "id": "S12-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜辞职＋感谢与交接｜安排完成任务与交接",
+    "back": "Before leaving, I will finish 【现有任务】 and prepare 【交接材料】. I can also 【交接协助】."
+  },
+  {
+    "id": "S12-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜辞职＋感谢与交接｜征询交接安排",
+    "back": "Would this handover arrangement work for you? I want to make the change as easy as possible for the team."
+  },
+  {
+    "id": "S12-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜辞职＋感谢与交接｜整篇模板",
+    "back": "Dear 【称呼】,\n\nI need to leave 【岗位】, with my final working day proposed as 【离职日期】. This is because 【具体原因】.\n\nWorking with 【团队】 has taught me how to 【工作收获】. I am grateful for the patient guidance I have received. Before leaving, I will finish 【现有任务】 and prepare 【交接材料】. I can also 【交接协助】.\n\nWould this handover arrangement work for you? I want to make the change as easy as possible for the team.\n\nYours sincerely,\n【题干指定署名】"
+  },
+  {
+    "id": "S13-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜祝贺＋准备建议｜表达祝贺",
+    "back": "Congratulations on 【好消息】! You worked hard for this opportunity, and I am excited to hear that 【具体消息】."
+  },
+  {
+    "id": "S13-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜祝贺＋准备建议｜提出准备建议并说明作用",
+    "back": "Before you 【进入新阶段】, it may help to 【建议一】. This will 【具体作用】."
+  },
+  {
+    "id": "S13-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜祝贺＋准备建议｜补充第二项建议",
+    "back": "I would also suggest 【建议二】. Knowing this could 【预期收益】."
+  },
+  {
+    "id": "S13-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜祝贺＋准备建议｜祝愿并提供帮助",
+    "back": "You have an exciting few months ahead. If you want someone to check 【准备材料】, I would enjoy going through it with you."
+  },
+  {
+    "id": "S13-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜祝贺＋准备建议｜整篇模板",
+    "back": "Dear 【称呼】,\n\nCongratulations on 【好消息】! You worked hard for this opportunity, and I am excited to hear that 【具体消息】.\n\nBefore you 【进入新阶段】, it may help to 【建议一】. This will 【具体作用】. I would also suggest 【建议二】. Knowing this could 【预期收益】.\n\nYou have an exciting few months ahead. If you want someone to check 【准备材料】, I would enjoy going through it with you.\n\nBest wishes,\n【题干指定署名】"
+  },
+  {
+    "id": "S14-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜提出方案＋征求意见｜提出调查切入点",
+    "back": "For our survey of 【调查主题】, I suggest starting with 【调查对象或地点】."
+  },
+  {
+    "id": "S14-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜提出方案＋征求意见｜解释方案的理由",
+    "back": "This would give us a useful range of responses because 【理由】."
+  },
+  {
+    "id": "S14-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜提出方案＋征求意见｜说明方法与调查内容",
+    "back": "We could 【调查方法及时间安排】. The questions should cover 【调查内容】."
+  },
+  {
+    "id": "S14-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜提出方案＋征求意见｜安排双方分工",
+    "back": "I can 【我方任务】, while you could 【对方任务】. We should 【注意事项】."
+  },
+  {
+    "id": "S14-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜提出方案＋征求意见｜征求意见并共同确定安排",
+    "back": "Does this approach seem manageable to you? Please suggest any changes, especially to 【重点征询方面】, before we settle the schedule together."
+  },
+  {
+    "id": "S14-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜提出方案＋征求意见｜整篇模板",
+    "back": "Dear 【称呼】,\n\nFor our survey of 【调查主题】, I suggest starting with 【调查对象或地点】. This would give us a useful range of responses because 【理由】.\n\nWe could 【调查方法及时间安排】. The questions should cover 【调查内容】. I can 【我方任务】, while you could 【对方任务】. We should 【注意事项】.\n\nDoes this approach seem manageable to you? Please suggest any changes, especially to 【重点征询方面】, before we settle the schedule together.\n\nBest wishes,\n【题干指定署名】"
+  },
+  {
+    "id": "S15-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜招募通知｜说明招募与工作内容",
+    "back": "【发布机构】 needs student volunteers to 【服务任务】 during 【活动】. The work involves 【具体职责】."
+  },
+  {
+    "id": "S15-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜招募通知｜列出申请条件与培训",
+    "back": "Applicants should be 【能力要求】 and able to attend 【培训安排】."
+  },
+  {
+    "id": "S15-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜招募通知｜区分经验与必要条件",
+    "back": "【相关经验】 is useful but is not required, as 【支持材料】 will be provided."
+  },
+  {
+    "id": "S15-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜招募通知｜说明时间要求",
+    "back": "Volunteers should be available for 【时间承诺】."
+  },
+  {
+    "id": "S15-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜招募通知｜交代申请方式与后续选拔",
+    "back": "To apply, send 【申请材料】 to 【报名渠道】 by 【截止日期】. Shortlisted students will receive details of 【选拔环节】."
+  },
+  {
+    "id": "S15-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜招募通知｜整篇模板",
+    "back": "Notice\n\n【发布日期】\n\n【发布机构】 needs student volunteers to 【服务任务】 during 【活动】. The work involves 【具体职责】.\n\nApplicants should be 【能力要求】 and able to attend 【培训安排】. 【相关经验】 is useful but is not required, as 【支持材料】 will be provided. Volunteers should be available for 【时间承诺】.\n\nTo apply, send 【申请材料】 to 【报名渠道】 by 【截止日期】. Shortlisted students will receive details of 【选拔环节】.\n\n【发布机构】"
+  },
+  {
+    "id": "S16-F01",
+    "group": "小作文功能句",
+    "front": "小作文｜活动通知｜交代活动时间地点",
+    "back": "【活动】 will take place at 【地点】 on 【日期】, between 【开始时间】 and 【结束时间】."
+  },
+  {
+    "id": "S16-F02",
+    "group": "小作文功能句",
+    "front": "小作文｜活动通知｜说明携带物品",
+    "back": "Students can bring 【所需物品及要求】."
+  },
+  {
+    "id": "S16-F03",
+    "group": "小作文功能句",
+    "front": "小作文｜活动通知｜说明参与方式",
+    "back": "Participants will 【具体参与方式】."
+  },
+  {
+    "id": "S16-F04",
+    "group": "小作文功能句",
+    "front": "小作文｜活动通知｜交代准备要求与限制",
+    "back": "Please 【准备事项】. 【限制内容】 will not be accepted because 【限制理由】."
+  },
+  {
+    "id": "S16-F05",
+    "group": "小作文功能句",
+    "front": "小作文｜活动通知｜交代报名方式",
+    "back": "Register at 【报名渠道】 by 【截止日期】 if you wish to 【参加事项】."
+  },
+  {
+    "id": "S16-F06",
+    "group": "小作文功能句",
+    "front": "小作文｜活动通知｜说明无需登记的参与方式",
+    "back": "Visitors who only want to 【无需登记的活动】 may come without registering. Bring 【所需物品】."
+  },
+  {
+    "id": "S16-T",
+    "group": "小作文整篇模板",
+    "front": "小作文｜活动通知｜整篇模板",
+    "back": "Notice\n\n【发布日期】\n\n【活动】 will take place at 【地点】 on 【日期】, between 【开始时间】 and 【结束时间】. Students can bring 【所需物品及要求】.\n\nParticipants will 【具体参与方式】. Please 【准备事项】. 【限制内容】 will not be accepted because 【限制理由】.\n\nRegister at 【报名渠道】 by 【截止日期】 if you wish to 【参加事项】. Visitors who only want to 【无需登记的活动】 may come without registering. Bring 【所需物品】.\n\n【发布机构】"
+  },
+  {
+    "id": "B01-F01",
+    "group": "大作文功能句",
+    "front": "大作文｜静态占比｜指出最大项",
+    "back": "【最大项】 is the leading choice in this survey of 【调查主题及人群】."
+  },
+  {
+    "id": "B01-F02",
+    "group": "大作文功能句",
+    "front": "大作文｜静态占比｜比较主要比例",
+    "back": "It receives 【比例一】 of responses, against 【比例二】 for 【第二项】 and 【比例三】 for 【第三项】."
+  },
+  {
+    "id": "B01-F03",
+    "group": "大作文功能句",
+    "front": "大作文｜静态占比｜说明首尾差距",
+    "back": "The difference between the first and last options is 【差值】 percentage points."
+  },
+  {
+    "id": "B01-F04",
+    "group": "大作文功能句",
+    "front": "大作文｜静态占比｜提出可能原因并展开",
+    "back": "One possible explanation concerns 【影响因素】. It can make 【选择或行为】 more attractive by 【具体机制】."
+  },
+  {
+    "id": "B01-F05",
+    "group": "大作文功能句",
+    "front": "大作文｜静态占比｜保留另一选项的合理性",
+    "back": "For those who 【另一类需求】, however, 【另一选项】 may offer 【相应优势】."
+  },
+  {
+    "id": "B01-F06",
+    "group": "大作文功能句",
+    "front": "大作文｜静态占比｜从需求提出改进",
+    "back": "For 【行动主体】, the useful question is how to support 【实际需求】. They could 【具体措施】 so that 【预期效果】."
+  },
+  {
+    "id": "B01-F07",
+    "group": "大作文功能句",
+    "front": "大作文｜静态占比｜评价具体措施",
+    "back": "Providing 【实际支持】 seems more useful than 【空泛做法】."
+  },
+  {
+    "id": "B01-T",
+    "group": "大作文整篇模板",
+    "front": "大作文｜静态占比｜整篇模板",
+    "back": "【最大项】 is the leading choice in this survey of 【调查主题及人群】. It receives 【比例一】 of responses, against 【比例二】 for 【第二项】 and 【比例三】 for 【第三项】. The difference between the first and last options is 【差值】 percentage points.\n\nOne possible explanation concerns 【影响因素】. It can make 【选择或行为】 more attractive by 【具体机制】. For those who 【另一类需求】, however, 【另一选项】 may offer 【相应优势】.\n\nFor 【行动主体】, the useful question is how to support 【实际需求】. They could 【具体措施】 so that 【预期效果】. Providing 【实际支持】 seems more useful than 【空泛做法】."
+  },
+  {
+    "id": "B02-F01",
+    "group": "大作文功能句",
+    "front": "大作文｜静态多选调查｜指出两项主要收获",
+    "back": "【收获一】 and 【收获二】 stand out in the responses about 【活动】."
+  },
+  {
+    "id": "B02-F02",
+    "group": "大作文功能句",
+    "front": "大作文｜静态多选调查｜比较多选比例",
+    "back": "They are mentioned by 【比例一】 and 【比例二】 of participants respectively, whereas 【其他收获】 receives 【比例三】."
+  },
+  {
+    "id": "B02-F03",
+    "group": "大作文功能句",
+    "front": "大作文｜静态多选调查｜说明多选比例重叠",
+    "back": "Since respondents could select several benefits, the percentages describe overlapping experiences rather than separate shares of a whole."
+  },
+  {
+    "id": "B02-F04",
+    "group": "大作文功能句",
+    "front": "大作文｜静态多选调查｜解释首要收获",
+    "back": "The prominence of 【首要收获】 is understandable. Through 【活动环节】, participants can 【实际收益】."
+  },
+  {
+    "id": "B02-F05",
+    "group": "大作文功能句",
+    "front": "大作文｜静态多选调查｜说明相关收益与次要项价值",
+    "back": "Such experiences may explain why 【第二项收获】 receives considerable attention alongside 【第一项收获】. 【其他收获】 remains a benefit, even though fewer respondents identify it."
+  },
+  {
+    "id": "B02-F06",
+    "group": "大作文功能句",
+    "front": "大作文｜静态多选调查｜提出活动改进",
+    "back": "The findings suggest a useful direction for 【后续活动】: combine 【环节一】 with 【环节二】."
+  },
+  {
+    "id": "B02-F07",
+    "group": "大作文功能句",
+    "front": "大作文｜静态多选调查｜评价活动效果",
+    "back": "Evaluation should examine what participants actually gain, rather than judge 【活动】 only by the size of its audience."
+  },
+  {
+    "id": "B02-T",
+    "group": "大作文整篇模板",
+    "front": "大作文｜静态多选调查｜整篇模板",
+    "back": "【收获一】 and 【收获二】 stand out in the responses about 【活动】. They are mentioned by 【比例一】 and 【比例二】 of participants respectively, whereas 【其他收获】 receives 【比例三】. Since respondents could select several benefits, the percentages describe overlapping experiences rather than separate shares of a whole.\n\nThe prominence of 【首要收获】 is understandable. Through 【活动环节】, participants can 【实际收益】. Such experiences may explain why 【第二项收获】 receives considerable attention alongside 【第一项收获】. 【其他收获】 remains a benefit, even though fewer respondents identify it.\n\nThe findings suggest a useful direction for 【后续活动】: combine 【环节一】 with 【环节二】. Evaluation should examine what participants actually gain, rather than judge 【活动】 only by the size of its audience."
+  },
+  {
+    "id": "B03-F01",
+    "group": "大作文功能句",
+    "front": "大作文｜单项时间变化｜比较起点与终点",
+    "back": "【指标】 reached 【终值及单位】 in 【终年】, compared with 【初值及单位】 in 【起年】."
+  },
+  {
+    "id": "B03-F02",
+    "group": "大作文功能句",
+    "front": "大作文｜单项时间变化｜补充中间观测点",
+    "back": "The intermediate figure of 【中间值】 in 【中间年】 shows that 【变化特征】."
+  },
+  {
+    "id": "B03-F03",
+    "group": "大作文功能句",
+    "front": "大作文｜单项时间变化｜概括总体变化",
+    "back": "Overall, the final value was 【倍数】 times its initial level."
+  },
+  {
+    "id": "B03-F04",
+    "group": "大作文功能句",
+    "front": "大作文｜单项时间变化｜提出可能影响因素",
+    "back": "Several developments might account for 【变化现象】. 【影响因素一】 may allow people to 【行为一】, while 【影响因素二】 could encourage them to 【行为二】."
+  },
+  {
+    "id": "B03-F05",
+    "group": "大作文功能句",
+    "front": "大作文｜单项时间变化｜谨慎说明原因",
+    "back": "These are plausible explanations rather than facts established by the figures."
+  },
+  {
+    "id": "B03-F06",
+    "group": "大作文功能句",
+    "front": "大作文｜单项时间变化｜作有条件的评价并给措施",
+    "back": "The rise is encouraging if it reflects 【有益条件】. 【行动主体】 could build on it by 【改进措施】."
+  },
+  {
+    "id": "B03-F07",
+    "group": "大作文功能句",
+    "front": "大作文｜单项时间变化｜强调质量的价值",
+    "back": "Improving the quality of 【关注对象】 would give this numerical growth greater practical value."
+  },
+  {
+    "id": "B03-T",
+    "group": "大作文整篇模板",
+    "front": "大作文｜单项时间变化｜整篇模板",
+    "back": "【指标】 reached 【终值及单位】 in 【终年】, compared with 【初值及单位】 in 【起年】. The intermediate figure of 【中间值】 in 【中间年】 shows that 【变化特征】. Overall, the final value was 【倍数】 times its initial level.\n\nSeveral developments might account for 【变化现象】. 【影响因素一】 may allow people to 【行为一】, while 【影响因素二】 could encourage them to 【行为二】. These are plausible explanations rather than facts established by the figures.\n\nThe rise is encouraging if it reflects 【有益条件】. 【行动主体】 could build on it by 【改进措施】. Improving the quality of 【关注对象】 would give this numerical growth greater practical value."
+  },
+  {
+    "id": "B04-F01",
+    "group": "大作文功能句",
+    "front": "大作文｜双项反向变化｜概括相反方向",
+    "back": "【系列A】 gained ground between the two survey years, while 【系列B】 moved in the opposite direction."
+  },
+  {
+    "id": "B04-F02",
+    "group": "大作文功能句",
+    "front": "大作文｜双项反向变化｜报告上升项",
+    "back": "From 【起年】 to 【终年】, the proportion of 【A对应群体】 went from 【A初值】 to 【A终值】."
+  },
+  {
+    "id": "B04-F03",
+    "group": "大作文功能句",
+    "front": "大作文｜双项反向变化｜报告下降项与末年差距",
+    "back": "The corresponding 【B指标】 dropped from 【B初值】 to 【B终值】, leaving 【A】 ahead by 【差值】 percentage points in the final year."
+  },
+  {
+    "id": "B04-F04",
+    "group": "大作文功能句",
+    "front": "大作文｜双项反向变化｜提出相对便利性的解释",
+    "back": "Changes in the relative convenience of these options could be relevant. 【因素一】 may encourage 【行为一】, whereas 【因素二】 can make 【行为二】 less attractive."
+  },
+  {
+    "id": "B04-F05",
+    "group": "大作文功能句",
+    "front": "大作文｜双项反向变化｜限定数据能够证明的范围",
+    "back": "The chart supports a comparison of 【现象】, without proving that 【因果结论】."
+  },
+  {
+    "id": "B04-F06",
+    "group": "大作文功能句",
+    "front": "大作文｜双项反向变化｜指出改进方向",
+    "back": "For 【行动主体】, the results offer a reason to examine 【服务或措施】. They could 【具体行动】 to 【预期效果】."
+  },
+  {
+    "id": "B04-F07",
+    "group": "大作文功能句",
+    "front": "大作文｜双项反向变化｜兼顾不同情况",
+    "back": "【另一种选择】 may still be necessary for 【特定情况】, so improvements should account for different circumstances."
+  },
+  {
+    "id": "B04-T",
+    "group": "大作文整篇模板",
+    "front": "大作文｜双项反向变化｜整篇模板",
+    "back": "【系列A】 gained ground between the two survey years, while 【系列B】 moved in the opposite direction. From 【起年】 to 【终年】, the proportion of 【A对应群体】 went from 【A初值】 to 【A终值】. The corresponding 【B指标】 dropped from 【B初值】 to 【B终值】, leaving 【A】 ahead by 【差值】 percentage points in the final year.\n\nChanges in the relative convenience of these options could be relevant. 【因素一】 may encourage 【行为一】, whereas 【因素二】 can make 【行为二】 less attractive. The chart supports a comparison of 【现象】, without proving that 【因果结论】.\n\nFor 【行动主体】, the results offer a reason to examine 【服务或措施】. They could 【具体行动】 to 【预期效果】. 【另一种选择】 may still be necessary for 【特定情况】, so improvements should account for different circumstances."
+  },
+  {
+    "id": "B05-F01",
+    "group": "大作文功能句",
+    "front": "大作文｜不同群体的静态对比｜说明群体差异",
+    "back": "【指标】 differs noticeably across the three 【群体总称】."
+  },
+  {
+    "id": "B05-F02",
+    "group": "大作文功能句",
+    "front": "大作文｜不同群体的静态对比｜列出三组数值",
+    "back": "The figure for 【群体A】 is 【A值】, compared with 【B值】 for 【群体B】 and 【C值】 for 【群体C】."
+  },
+  {
+    "id": "B05-F03",
+    "group": "大作文功能句",
+    "front": "大作文｜不同群体的静态对比｜说明群体差距",
+    "back": "This creates a gap of 【差值】 percentage points between the first and third groups."
+  },
+  {
+    "id": "B05-F04",
+    "group": "大作文功能句",
+    "front": "大作文｜不同群体的静态对比｜提出群体差异的原因",
+    "back": "Different 【群体条件】 may help explain the pattern. Those facing 【具体限制】 might find it harder to 【相关行为】."
+  },
+  {
+    "id": "B05-F05",
+    "group": "大作文功能句",
+    "front": "大作文｜不同群体的静态对比｜补充另一种可能",
+    "back": "【群体】 may also have more access to 【资源】. Yet these possibilities require further evidence."
+  },
+  {
+    "id": "B05-F06",
+    "group": "大作文功能句",
+    "front": "大作文｜不同群体的静态对比｜先了解障碍再提出措施",
+    "back": "A useful response would be to ask 【人群】 what prevents them from 【相关行动】. 【行动主体】 could then 【具体措施】."
+  },
+  {
+    "id": "B05-F07",
+    "group": "大作文功能句",
+    "front": "大作文｜不同群体的静态对比｜明确改进目标",
+    "back": "The aim should be to remove practical barriers for each group and help them 【实际目标】."
+  },
+  {
+    "id": "B05-T",
+    "group": "大作文整篇模板",
+    "front": "大作文｜不同群体的静态对比｜整篇模板",
+    "back": "【指标】 differs noticeably across the three 【群体总称】. The figure for 【群体A】 is 【A值】, compared with 【B值】 for 【群体B】 and 【C值】 for 【群体C】. This creates a gap of 【差值】 percentage points between the first and third groups.\n\nDifferent 【群体条件】 may help explain the pattern. Those facing 【具体限制】 might find it harder to 【相关行为】. 【群体】 may also have more access to 【资源】. Yet these possibilities require further evidence.\n\nA useful response would be to ask 【人群】 what prevents them from 【相关行动】. 【行动主体】 could then 【具体措施】. The aim should be to remove practical barriers for each group and help them 【实际目标】."
+  },
+  {
+    "id": "B06-F01",
+    "group": "大作文功能句",
+    "front": "大作文｜表格总量与单位平均值｜比较总量与平均值",
+    "back": "【对象A】 records a larger total for 【总量指标】, but 【对象B】 has a higher average per 【单位】."
+  },
+  {
+    "id": "B06-F02",
+    "group": "大作文功能句",
+    "front": "大作文｜表格总量与单位平均值｜给出总量与分母",
+    "back": "The table gives A 【A总量】 across 【A分母】 and B 【B总量】 across 【B分母】."
+  },
+  {
+    "id": "B06-F03",
+    "group": "大作文功能句",
+    "front": "大作文｜表格总量与单位平均值｜报告计算结果",
+    "back": "Dividing 【总量指标】 by 【分母指标】 produces averages of 【A平均值】 and 【B平均值】 respectively."
+  },
+  {
+    "id": "B06-F04",
+    "group": "大作文功能句",
+    "front": "大作文｜表格总量与单位平均值｜解释指标区别",
+    "back": "This distinction matters when assessing 【评价对象】. A larger 【分母指标】 may spread 【总量对象】 across 【范围】."
+  },
+  {
+    "id": "B06-F05",
+    "group": "大作文功能句",
+    "front": "大作文｜表格总量与单位平均值｜说明单一指标的局限",
+    "back": "An average cannot reveal 【隐藏的差异】. Neither 【指标一】 nor 【指标二】 is sufficient to measure 【质量或效果】."
+  },
+  {
+    "id": "B06-F06",
+    "group": "大作文功能句",
+    "front": "大作文｜表格总量与单位平均值｜建议采用多项指标",
+    "back": "【行动主体】 could 【核查行动】 before 【作出决定】. They should also consider 【其他因素】."
+  },
+  {
+    "id": "B06-F07",
+    "group": "大作文功能句",
+    "front": "大作文｜表格总量与单位平均值｜比较多维评价与单一排名",
+    "back": "Decisions based on several relevant measures would be more useful than 【单指标排名做法】."
+  },
+  {
+    "id": "B06-T",
+    "group": "大作文整篇模板",
+    "front": "大作文｜表格总量与单位平均值｜整篇模板",
+    "back": "【对象A】 records a larger total for 【总量指标】, but 【对象B】 has a higher average per 【单位】. The table gives A 【A总量】 across 【A分母】 and B 【B总量】 across 【B分母】. Dividing 【总量指标】 by 【分母指标】 produces averages of 【A平均值】 and 【B平均值】 respectively.\n\nThis distinction matters when assessing 【评价对象】. A larger 【分母指标】 may spread 【总量对象】 across 【范围】. An average cannot reveal 【隐藏的差异】. Neither 【指标一】 nor 【指标二】 is sufficient to measure 【质量或效果】.\n\n【行动主体】 could 【核查行动】 before 【作出决定】. They should also consider 【其他因素】. Decisions based on several relevant measures would be more useful than 【单指标排名做法】."
+  },
+  {
+    "id": "B07-F01",
+    "group": "大作文功能句",
+    "front": "大作文｜两期构成变化｜指出比重增加项",
+    "back": "【增加项】 occupies a larger place in 【调查主题】 in the later chart."
+  },
+  {
+    "id": "B07-F02",
+    "group": "大作文功能句",
+    "front": "大作文｜两期构成变化｜比较两个变化项",
+    "back": "Its share is 【增加项终值】 in 【终年】, up from 【增加项初值】 in 【起年】, while 【下降项】 moves from 【下降项初值】 to 【下降项终值】."
+  },
+  {
+    "id": "B07-F03",
+    "group": "大作文功能句",
+    "front": "大作文｜两期构成变化｜报告保持项与领先差距",
+    "back": "The share for 【保持项】 remains at 【比例】. 【最大项】 is still the largest category, although its lead over 【另一项】 narrows from 【初期差距】 to 【末期差距】 percentage points."
+  },
+  {
+    "id": "B07-F04",
+    "group": "大作文功能句",
+    "front": "大作文｜两期构成变化｜提出不同选择动机",
+    "back": "The shift may reflect more than one consideration. Some 【人群】 could be seeking 【目标一】; others may want 【目标二】."
+  },
+  {
+    "id": "B07-F05",
+    "group": "大作文功能句",
+    "front": "大作文｜两期构成变化｜说明占比与人数的界限",
+    "back": "The charts do not provide 【缺少的总量】, so 【占比变化】 should not be treated as proof that 【绝对数量结论】."
+  },
+  {
+    "id": "B07-F06",
+    "group": "大作文功能句",
+    "front": "大作文｜两期构成变化｜提供选择指导",
+    "back": "【行动主体】 could respond with guidance that presents 【不同路径】 realistically. Advice about 【指导内容】 would help 【人群】 choose with better information."
+  },
+  {
+    "id": "B07-F07",
+    "group": "大作文功能句",
+    "front": "大作文｜两期构成变化｜关注选择质量",
+    "back": "The quality of their decisions matters alongside the distribution of 【分类对象】."
+  },
+  {
+    "id": "B07-T",
+    "group": "大作文整篇模板",
+    "front": "大作文｜两期构成变化｜整篇模板",
+    "back": "【增加项】 occupies a larger place in 【调查主题】 in the later chart. Its share is 【增加项终值】 in 【终年】, up from 【增加项初值】 in 【起年】, while 【下降项】 moves from 【下降项初值】 to 【下降项终值】. The share for 【保持项】 remains at 【比例】. 【最大项】 is still the largest category, although its lead over 【另一项】 narrows from 【初期差距】 to 【末期差距】 percentage points.\n\nThe shift may reflect more than one consideration. Some 【人群】 could be seeking 【目标一】; others may want 【目标二】. The charts do not provide 【缺少的总量】, so 【占比变化】 should not be treated as proof that 【绝对数量结论】.\n\n【行动主体】 could respond with guidance that presents 【不同路径】 realistically. Advice about 【指导内容】 would help 【人群】 choose with better information. The quality of their decisions matters alongside the distribution of 【分类对象】."
+  },
+  {
+    "id": "B08-F01",
+    "group": "大作文功能句",
+    "front": "大作文｜图画行为对比｜描述共同情境与不同行为",
+    "back": "【人物】 face 【共同情境】, but their immediate actions differ. One 【行为A】, whereas the other 【行为B】."
+  },
+  {
+    "id": "B08-F02",
+    "group": "大作文功能句",
+    "front": "大作文｜图画行为对比｜从对比引出主题",
+    "back": "The contrast draws attention to a familiar difficulty: 【主题】."
+  },
+  {
+    "id": "B08-F03",
+    "group": "大作文功能句",
+    "front": "大作文｜图画行为对比｜解释做法的作用",
+    "back": "【做法】 can make 【困难】 easier to handle by 【具体机制】."
+  },
+  {
+    "id": "B08-F04",
+    "group": "大作文功能句",
+    "front": "大作文｜图画行为对比｜与另一行为进行比较",
+    "back": "【对照行为】, by comparison, may leave 【原有问题】 unresolved."
+  },
+  {
+    "id": "B08-F05",
+    "group": "大作文功能句",
+    "front": "大作文｜图画行为对比｜限定观点避免绝对化",
+    "back": "This does not mean that 【应避免的绝对化理解】. Rather, 【准确观点】."
+  },
+  {
+    "id": "B08-F06",
+    "group": "大作文功能句",
+    "front": "大作文｜图画行为对比｜给出具体行动",
+    "back": "【行动主体】 can apply this idea by 【具体行动】, such as 【具体例子】."
+  },
+  {
+    "id": "B08-F07",
+    "group": "大作文功能句",
+    "front": "大作文｜图画行为对比｜补充外部支持",
+    "back": "【支持者】 can support them by 【支持办法】. Progress becomes more manageable when 【必要条件】."
+  },
+  {
+    "id": "B08-T",
+    "group": "大作文整篇模板",
+    "front": "大作文｜图画行为对比｜整篇模板",
+    "back": "【人物】 face 【共同情境】, but their immediate actions differ. One 【行为A】, whereas the other 【行为B】. The contrast draws attention to a familiar difficulty: 【主题】.\n\n【做法】 can make 【困难】 easier to handle by 【具体机制】. 【对照行为】, by comparison, may leave 【原有问题】 unresolved. This does not mean that 【应避免的绝对化理解】. Rather, 【准确观点】.\n\n【行动主体】 can apply this idea by 【具体行动】, such as 【具体例子】. 【支持者】 can support them by 【支持办法】. Progress becomes more manageable when 【必要条件】."
+  }
+]
