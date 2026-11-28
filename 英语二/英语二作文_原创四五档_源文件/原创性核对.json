@@ -1,0 +1,754 @@
+{
+  "method": "NFKC, lowercase; English words a-z including function words. Anki cloze markup stripped. For each candidate paragraph, union positions covered by exact matching n-word sequences in any supplied source, divided by all candidate English tokens. Slots are boundaries and excluded; mandatory format excluded. All 32 source sets are unioned. Main target: <=5% 5-word coverage and 0% 8-word coverage, separately for every template and model.",
+  "sources": 32,
+  "pdf_pages": 678,
+  "anki_notes": 30,
+  "max5": 4.63,
+  "max8": 0.0,
+  "all_pass": true,
+  "rows": [
+    {
+      "id": "B01",
+      "title": "静态占比：先比较，再解释选择",
+      "form": "template",
+      "body_word_count": 150,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 57,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B01",
+      "title": "静态占比：先比较，再解释选择",
+      "form": "model",
+      "body_word_count": 150,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 146,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B02",
+      "title": "静态多选：解释收益，避免凑成百分百",
+      "form": "template",
+      "body_word_count": 154,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 81,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B02",
+      "title": "静态多选：解释收益，避免凑成百分百",
+      "form": "model",
+      "body_word_count": 154,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 151,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B03",
+      "title": "单项时间变化：起终点与变化形态",
+      "form": "template",
+      "body_word_count": 158,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 50,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B03",
+      "title": "单项时间变化：起终点与变化形态",
+      "form": "model",
+      "body_word_count": 158,
+      "coverage4": 2.614,
+      "hits4": [
+        "that the number of"
+      ],
+      "compared_english_tokens": 153,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B04",
+      "title": "双项时间变化：方向与差距",
+      "form": "template",
+      "body_word_count": 158,
+      "coverage4": 5.195,
+      "hits4": [
+        "in the final year"
+      ],
+      "compared_english_tokens": 77,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B04",
+      "title": "双项时间变化：方向与差距",
+      "form": "model",
+      "body_word_count": 158,
+      "coverage4": 2.649,
+      "hits4": [
+        "in the final year"
+      ],
+      "compared_english_tokens": 151,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B05",
+      "title": "不同群体对比：差异不写成趋势",
+      "form": "template",
+      "body_word_count": 160,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 65,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B05",
+      "title": "不同群体对比：差异不写成趋势",
+      "form": "model",
+      "body_word_count": 160,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 156,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B06",
+      "title": "多指标表格：数量与效率分开比较",
+      "form": "template",
+      "body_word_count": 156,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 66,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B06",
+      "title": "多指标表格：数量与效率分开比较",
+      "form": "model",
+      "body_word_count": 156,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 150,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B07",
+      "title": "两期结构对比：比例变化与总量边界",
+      "form": "template",
+      "body_word_count": 156,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 88,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B07",
+      "title": "两期结构对比：比例变化与总量边界",
+      "form": "model",
+      "body_word_count": 156,
+      "coverage4": 2.721,
+      "hits4": [
+        "the total number of"
+      ],
+      "compared_english_tokens": 147,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B08",
+      "title": "图画备用：可见行为与现实机制",
+      "form": "template",
+      "body_word_count": 155,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 37,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "B08",
+      "title": "图画备用：可见行为与现实机制",
+      "form": "model",
+      "body_word_count": 155,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 155,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S01",
+      "title": "邀请＋介绍活动",
+      "form": "template",
+      "body_word_count": 107,
+      "coverage4": 15.686,
+      "hits4": [
+        "could you tell me",
+        "whether you can attend"
+      ],
+      "compared_english_tokens": 51,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S01",
+      "title": "邀请＋介绍活动",
+      "form": "model",
+      "body_word_count": 107,
+      "coverage4": 11.538,
+      "hits4": [
+        "could you tell me",
+        "join us as a",
+        "whether you can attend"
+      ],
+      "compared_english_tokens": 104,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S02",
+      "title": "接受邀请＋介绍发言内容",
+      "form": "template",
+      "body_word_count": 104,
+      "coverage4": 6.25,
+      "hits4": [
+        "begin with i will"
+      ],
+      "compared_english_tokens": 64,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S02",
+      "title": "接受邀请＋介绍发言内容",
+      "form": "model",
+      "body_word_count": 104,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 103,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S03",
+      "title": "婉拒邀请＋提出替代办法",
+      "form": "template",
+      "body_word_count": 105,
+      "coverage4": 14.035,
+      "hits4": [
+        "i know you have",
+        "when you have time"
+      ],
+      "compared_english_tokens": 57,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S03",
+      "title": "婉拒邀请＋提出替代办法",
+      "form": "model",
+      "body_word_count": 105,
+      "coverage4": 7.619,
+      "hits4": [
+        "i know you have",
+        "when you have time"
+      ],
+      "compared_english_tokens": 105,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S04",
+      "title": "建议＋具体操作与理由",
+      "form": "template",
+      "body_word_count": 110,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 29,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S04",
+      "title": "建议＋具体操作与理由",
+      "form": "model",
+      "body_word_count": 110,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 110,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S05",
+      "title": "推荐选择＋匹配对方需求",
+      "form": "template",
+      "body_word_count": 109,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 45,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S05",
+      "title": "推荐选择＋匹配对方需求",
+      "form": "model",
+      "body_word_count": 109,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 109,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S06",
+      "title": "道歉＋承担影响＋具体补救",
+      "form": "template",
+      "body_word_count": 110,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 50,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S06",
+      "title": "道歉＋承担影响＋具体补救",
+      "form": "model",
+      "body_word_count": 110,
+      "coverage4": 3.636,
+      "hits4": [
+        "i will send it"
+      ],
+      "compared_english_tokens": 110,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S07",
+      "title": "感谢＋询问细节／回请",
+      "form": "template",
+      "body_word_count": 113,
+      "coverage4": 22.222,
+      "hits4": [
+        "i would like to",
+        "i would love to",
+        "with me i would"
+      ],
+      "compared_english_tokens": 45,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S07",
+      "title": "感谢＋询问细节／回请",
+      "form": "model",
+      "body_word_count": 113,
+      "coverage4": 12.389,
+      "hits4": [
+        "i would like to",
+        "i would love to",
+        "the video of your",
+        "with me i would"
+      ],
+      "compared_english_tokens": 113,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S08",
+      "title": "投诉＋问题证据＋解决要求",
+      "form": "template",
+      "body_word_count": 109,
+      "coverage4": 6.557,
+      "hits4": [
+        "so that i can"
+      ],
+      "compared_english_tokens": 61,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S08",
+      "title": "投诉＋问题证据＋解决要求",
+      "form": "model",
+      "body_word_count": 109,
+      "coverage4": 3.67,
+      "hits4": [
+        "so that i can"
+      ],
+      "compared_english_tokens": 109,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S09",
+      "title": "咨询＋明确问题与用途",
+      "form": "template",
+      "body_word_count": 111,
+      "coverage4": 11.268,
+      "hits4": [
+        "i am willing to",
+        "send me the relevant"
+      ],
+      "compared_english_tokens": 71,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S09",
+      "title": "咨询＋明确问题与用途",
+      "form": "model",
+      "body_word_count": 111,
+      "coverage4": 7.207,
+      "hits4": [
+        "i am willing to",
+        "send me the relevant"
+      ],
+      "compared_english_tokens": 111,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S10",
+      "title": "请求帮助＋限定工作量",
+      "form": "template",
+      "body_word_count": 112,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 66,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S10",
+      "title": "请求帮助＋限定工作量",
+      "form": "model",
+      "body_word_count": 112,
+      "coverage4": 7.08,
+      "hits4": [
+        "about the history of",
+        "to know whether the"
+      ],
+      "compared_english_tokens": 113,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S11",
+      "title": "申请岗位＋资格与职责对应",
+      "form": "template",
+      "body_word_count": 113,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 42,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S11",
+      "title": "申请岗位＋资格与职责对应",
+      "form": "model",
+      "body_word_count": 113,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 113,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S12",
+      "title": "辞职＋感谢＋交接",
+      "form": "template",
+      "body_word_count": 110,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 58,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S12",
+      "title": "辞职＋感谢＋交接",
+      "form": "model",
+      "body_word_count": 110,
+      "coverage4": 3.67,
+      "hits4": [
+        "a change in my"
+      ],
+      "compared_english_tokens": 109,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S13",
+      "title": "祝贺＋后续准备建议",
+      "form": "template",
+      "body_word_count": 111,
+      "coverage4": 7.692,
+      "hits4": [
+        "excited to hear that"
+      ],
+      "compared_english_tokens": 52,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S13",
+      "title": "祝贺＋后续准备建议",
+      "form": "model",
+      "body_word_count": 111,
+      "coverage4": 4.464,
+      "hits4": [
+        "excited to hear that",
+        "to hear that you"
+      ],
+      "compared_english_tokens": 112,
+      "coverage5": 4.464,
+      "hits5": [
+        "excited to hear that you"
+      ],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S14",
+      "title": "提出方案＋征求意见",
+      "form": "template",
+      "body_word_count": 110,
+      "coverage4": 0.0,
+      "hits4": [],
+      "compared_english_tokens": 40,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S14",
+      "title": "提出方案＋征求意见",
+      "form": "model",
+      "body_word_count": 110,
+      "coverage4": 3.636,
+      "hits4": [
+        "the main dining hall"
+      ],
+      "compared_english_tokens": 110,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S15",
+      "title": "招募通知：任务、条件与报名",
+      "form": "template",
+      "body_word_count": 107,
+      "coverage4": 9.302,
+      "hits4": [
+        "applicants should be and"
+      ],
+      "compared_english_tokens": 43,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S15",
+      "title": "招募通知：任务、条件与报名",
+      "form": "model",
+      "body_word_count": 107,
+      "coverage4": 3.738,
+      "hits4": [
+        "basic information about the"
+      ],
+      "compared_english_tokens": 107,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S16",
+      "title": "活动通知：事项、参与与提醒",
+      "form": "template",
+      "body_word_count": 111,
+      "coverage4": 23.81,
+      "hits4": [
+        "take place in on",
+        "will take place in"
+      ],
+      "compared_english_tokens": 21,
+      "coverage5": 0.0,
+      "hits5": [],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    },
+    {
+      "id": "S16",
+      "title": "活动通知：事项、参与与提醒",
+      "form": "model",
+      "body_word_count": 111,
+      "coverage4": 5.556,
+      "hits4": [
+        "place in the student",
+        "take place in the",
+        "will take place in"
+      ],
+      "compared_english_tokens": 108,
+      "coverage5": 4.63,
+      "hits5": [
+        "take place in the student"
+      ],
+      "coverage8": 0.0,
+      "hits8": [],
+      "pass": true
+    }
+  ]
+}

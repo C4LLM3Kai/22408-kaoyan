@@ -1,0 +1,290 @@
+[
+  {
+    "id": "P01",
+    "path": "/Users/shaoyikai/Desktop/考研/英语二/英语二小作文_顶配模板手册_源文件/主文档.pdf",
+    "name": "主文档.pdf",
+    "sha256": "9adef94a120448c06c1d13eed2f496bf34874e84947c57ec263eff849a33203c",
+    "pages": 13,
+    "method": "PDF text layer",
+    "chars": 15056
+  },
+  {
+    "id": "P02",
+    "path": "/Users/shaoyikai/Desktop/考研/英语二/英语二大作文_顶配模板手册.pdf",
+    "name": "英语二大作文_顶配模板手册.pdf",
+    "sha256": "1aa9c9c4743fd9cddbf050837eedb13eedae81f0867f9b214b49775e55b706ee",
+    "pages": 10,
+    "method": "PDF text layer",
+    "chars": 13127
+  },
+  {
+    "id": "P03",
+    "path": "/Users/shaoyikai/Downloads/考研英语批改指令.pdf",
+    "name": "考研英语批改指令.pdf",
+    "sha256": "60aa690d796a897213b96e55523df166b3b5cc368579ce14af6c7d90bdba9584",
+    "pages": 7,
+    "method": "PDF text layer + hash-verified existing PDF text layer",
+    "chars": 14187
+  },
+  {
+    "id": "P04",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（一）学习计划【必看】/27南山作文模板吃鸡计划4.0（英二大作文学习计划）.pdf",
+    "name": "27南山作文模板吃鸡计划4.0（英二大作文学习计划）.pdf",
+    "sha256": "314a39e895a229a65395557539da8f3a1f1fba3c96877bd5c7058c36055392cf",
+    "pages": 2,
+    "method": "PDF text layer + hash-verified existing PDF text layer",
+    "chars": 4985
+  },
+  {
+    "id": "P05",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（一）学习计划【必看】/27南山作文模板吃鸡计划4.0（英二小作文学习计划）.pdf",
+    "name": "27南山作文模板吃鸡计划4.0（英二小作文学习计划）.pdf",
+    "sha256": "7f0c197a4b787e9776813af5e4e0ddabaffcb510b3fda14b950eea8468697e5b",
+    "pages": 1,
+    "method": "PDF text layer + hash-verified existing PDF text layer",
+    "chars": 2428
+  },
+  {
+    "id": "P06",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（三）万用模板/27南山作文吃鸡计划大作文万用模版.pdf",
+    "name": "27南山作文吃鸡计划大作文万用模版.pdf",
+    "sha256": "380c2dff4dadd9e70d42472c9a402b19f5a11555307643cf10915096c106528d",
+    "pages": 12,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 15302
+  },
+  {
+    "id": "P07",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（三）万用模板/27南山作文吃鸡计划小作文万用模版.pdf",
+    "name": "27南山作文吃鸡计划小作文万用模版.pdf",
+    "sha256": "84765f1b2260e4cd6bb933e2d1ca3bb0b9d6d94c0426ccb608faa119f2195e7b",
+    "pages": 9,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 9506
+  },
+  {
+    "id": "P08",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（二）写作思路+素材库【必看】/27南山作文模板吃鸡计划（大作文+素材库）.pdf",
+    "name": "27南山作文模板吃鸡计划（大作文+素材库）.pdf",
+    "sha256": "8144565f8bbffe9deb9b596dab13128442118e3c11770614b53ab72149b3b489",
+    "pages": 41,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 54805
+  },
+  {
+    "id": "P09",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（二）写作思路+素材库【必看】/27南山作文模板吃鸡计划（小作文素材库）.pdf",
+    "name": "27南山作文模板吃鸡计划（小作文素材库）.pdf",
+    "sha256": "4e627fb4eb2f32158453fb2b96adeb4e27263eb17cb54ab8b65f9b8135e56bc4",
+    "pages": 12,
+    "method": "PDF text layer + hash-verified existing PDF text layer",
+    "chars": 41831
+  },
+  {
+    "id": "P10",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（二）写作思路+素材库【必看】/27南山作文模板吃鸡计划（小作文）.pdf",
+    "name": "27南山作文模板吃鸡计划（小作文）.pdf",
+    "sha256": "f6fe7de96c8d4a9f58b737c8baccaf2111f9ebfc4921ddad8befe555c801c099",
+    "pages": 43,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 50663
+  },
+  {
+    "id": "P11",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（二）写作思路+素材库【必看】/【补充至90页】27南山大作文第二段补充句.pdf",
+    "name": "【补充至90页】27南山大作文第二段补充句.pdf",
+    "sha256": "122db4ddd3e4760932be44cfb5d3159849dfc45490c6c4505aa24c66d99b25e2",
+    "pages": 1,
+    "method": "PDF text layer + hash-verified existing PDF text layer",
+    "chars": 2383
+  },
+  {
+    "id": "P12",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27Monkey作文强化课笔记：大作文图画+图表.pdf",
+    "name": "27Monkey作文强化课笔记：大作文图画+图表.pdf",
+    "sha256": "74ac2f5679d840d7b0f35ad9e39ca77c113ed558d529142927b0360582e63ffe",
+    "pages": 20,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 28862
+  },
+  {
+    "id": "P13",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27Monkey作文强化课笔记：导学+小作文.pdf",
+    "name": "27Monkey作文强化课笔记：导学+小作文.pdf",
+    "sha256": "b6cf8ac08fa0edf4807403e333c8e9229b5e4ff88a49ad2401b1b4ad4de947dd",
+    "pages": 19,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 17887
+  },
+  {
+    "id": "P14",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27Monkey作文强化课笔记：思路结构进阶与金句.pdf",
+    "name": "27Monkey作文强化课笔记：思路结构进阶与金句.pdf",
+    "sha256": "a031f925b4ce785e1edb5446e6f03f4d80f586136858b74f7559958da567d4f4",
+    "pages": 7,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 7238
+  },
+  {
+    "id": "P15",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27周思成考研英语写作基础课（英二）.pdf",
+    "name": "27周思成考研英语写作基础课（英二）.pdf",
+    "sha256": "70c9ce0862f2e065d830d1d649289b1e4dd694f1620288984301ff03620f08ef",
+    "pages": 46,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 47413
+  },
+  {
+    "id": "P16",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27周思成考研英语写作零基础.pdf",
+    "name": "27周思成考研英语写作零基础.pdf",
+    "sha256": "72eec5b9dd7e6a94cbb7ca308049de1fbae4384a9f645f0dca510d5c45afcb01",
+    "pages": 27,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 29142
+  },
+  {
+    "id": "P17",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27柴荣老师英语二大作文笔记.pdf",
+    "name": "27柴荣老师英语二大作文笔记.pdf",
+    "sha256": "8e4d80493a154d0da326144ff0a6baa916223f9ba09e84cab953a7729369f20f",
+    "pages": 28,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 23256
+  },
+  {
+    "id": "P18",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27柴荣老师英语二小作文笔记.pdf",
+    "name": "27柴荣老师英语二小作文笔记.pdf",
+    "sha256": "160462a68fede053eeedecccbd34587ddc9eb928d626906e236947e287da9a3c",
+    "pages": 23,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 16890
+  },
+  {
+    "id": "P19",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27王晶婷考研英语写作模板课：大作文.pdf",
+    "name": "27王晶婷考研英语写作模板课：大作文.pdf",
+    "sha256": "61a13e2b46666c5e03e3d1f4d28fb367cf25910c7e7db54fc47c06ec430f6bf7",
+    "pages": 57,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 65995
+  },
+  {
+    "id": "P20",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27王晶婷考研英语写作模板课：小作文.pdf",
+    "name": "27王晶婷考研英语写作模板课：小作文.pdf",
+    "sha256": "61279d4740bda382544ed340275846b74c0819449cbaebd983313b7774f318ed",
+    "pages": 19,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 21370
+  },
+  {
+    "id": "P21",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27石雷鹏大作文技巧精讲（英二）.pdf",
+    "name": "27石雷鹏大作文技巧精讲（英二）.pdf",
+    "sha256": "fed1c23ef643e13faeefc4e83145ada065253d90a0dac6623fbbd6b607c187f5",
+    "pages": 10,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 13295
+  },
+  {
+    "id": "P22",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（五）赠送：名师方法论笔记/27石雷鹏小作文技巧精讲+实训1-3.pdf",
+    "name": "27石雷鹏小作文技巧精讲+实训1-3.pdf",
+    "sha256": "1a8dc1ec729dd32dbf8a0ec34179ee5636529cd8e2fd26eb5ea2410bf6ffc0ed",
+    "pages": 17,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 21780
+  },
+  {
+    "id": "P23",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（六）历年真题&范文等配套资料/【@牛南山】考研作文15类作文主题词汇.pdf",
+    "name": "【@牛南山】考研作文15类作文主题词汇.pdf",
+    "sha256": "59b7c9b9c5981a0f4b0476ca62491a327928c033c47bbdd773fad83b5469ce07",
+    "pages": 15,
+    "method": "PDF text layer + hash-verified existing PDF text layer",
+    "chars": 26944
+  },
+  {
+    "id": "P24",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（六）历年真题&范文等配套资料/【南山整理】历年真题范文英一大作文 .pdf",
+    "name": "【南山整理】历年真题范文英一大作文 .pdf",
+    "sha256": "20238131868340932a0544868e67d530156d4f2c1808678789e4d558eaf06296",
+    "pages": 39,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 51568
+  },
+  {
+    "id": "P25",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（六）历年真题&范文等配套资料/【南山整理】历年真题范文英一小作文 .pdf",
+    "name": "【南山整理】历年真题范文英一小作文 .pdf",
+    "sha256": "2576d4cc9e2e03406d84e6095d36524cc41c050dff88c204f8a2e82f92960876",
+    "pages": 44,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 45462
+  },
+  {
+    "id": "P26",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（六）历年真题&范文等配套资料/【南山整理】历年真题范文英二大作文.pdf",
+    "name": "【南山整理】历年真题范文英二大作文.pdf",
+    "sha256": "40329f1e0e71c6785204777276d3b865931b7584109e87e7a013ddd533deb05b",
+    "pages": 48,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 49618
+  },
+  {
+    "id": "P27",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（六）历年真题&范文等配套资料/【南山整理】历年真题范文英二小作文 .pdf",
+    "name": "【南山整理】历年真题范文英二小作文 .pdf",
+    "sha256": "7e08a2682699082c6cd867daa7482d6f8c907a87bd171776b273579ecf9f6b52",
+    "pages": 34,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 34069
+  },
+  {
+    "id": "P28",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（六）历年真题&范文等配套资料/英语一大作文真题合集 .pdf",
+    "name": "英语一大作文真题合集 .pdf",
+    "sha256": "21a38899ad815cc7b9f4f95b3e2e140288f185305b966607f7ff41763cfab676",
+    "pages": 27,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 16661
+  },
+  {
+    "id": "P29",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（六）历年真题&范文等配套资料/英语一小作文真题合集 .pdf",
+    "name": "英语一小作文真题合集 .pdf",
+    "sha256": "0072f0b79c510b4b4e17b2e484c3fd48b0183ec132b5186cc54f7f6989fe0e2e",
+    "pages": 17,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 21177
+  },
+  {
+    "id": "P30",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（六）历年真题&范文等配套资料/英语二大作文真题合集 .pdf",
+    "name": "英语二大作文真题合集 .pdf",
+    "sha256": "7a64bc271700b72bbeb7a9678b32923f0fa514c6e0e9d80b3585887f203c9e45",
+    "pages": 17,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 10541
+  },
+  {
+    "id": "P31",
+    "path": "/Users/shaoyikai/Downloads/27南山作文模板吃鸡计划4.0（英二）/（六）历年真题&范文等配套资料/英语二小作文真题合集 .pdf",
+    "name": "英语二小作文真题合集 .pdf",
+    "sha256": "c522b4cebb73b9a2091030a07d722a4994cf2da2de9b532bc82065029727816b",
+    "pages": 13,
+    "method": "PDF text layer + hash-verified existing Vision OCR",
+    "chars": 17612
+  },
+  {
+    "id": "A01",
+    "path": "/Users/shaoyikai/Downloads/考研英语二作文.apkg",
+    "name": "考研英语二作文.apkg",
+    "sha256": "a86ab20b85e1113dac772efff5f5abcba24262666e791fdb0ff23fe7e2547d09",
+    "notes": 30,
+    "method": "SQLite notes.flds; HTML stripped; field boundaries preserved",
+    "chars": 21351
+  }
+]
