@@ -1,0 +1,90 @@
+\documentclass[11pt,a4paper]{ctexart}
+\input{/Users/shaoyikai/Desktop/考研/22408-notes-skill/assets/note-preamble.tex}
+\renewcommand{\NoteFooter}{22408 一页纸笔记 · 408}
+\linespread{1.14}
+\begin{document}
+\notetitle{inode索引查找}{408}{操作系统·文件管理·索引结构}
+\sechead{一、四个概念的层次关系}
+
+\begin{itemize}
+
+\item \textbf{磁盘块}：物理寻址单位，大小 $B$（如 4KB）。
+
+\item \textbf{簇}：文件系统一次分配的磁盘块组（常 1 个或多个块），是空间分配单位，≠ 索引单位。
+
+\item \textbf{inode（索引节点）}：存放在\textbf{磁盘}上的元数据结构，含权限、大小、12 个直接索引指针、一/二/三级索引指针；\textbf{不存}文件名。
+
+\item \textbf{索引指针}：inode 里占 4B 的块号字段。直接索引指针 → 指向数据块；一/二/三级索引指针 → 指向\textbf{索引块}（块内再装 1024 个 4B 指针）。
+
+\end{itemize}
+
+\notebox{链条：文件名 → 目录项 → inode（磁盘）→ 索引指针 → 磁盘块 → 数据。}
+
+\sechead{二、容量公式（必背）}
+
+\[
+\text{每块容纳指针数}=\frac{B}{4\,\text{B}}=\frac{4096}{4}=1024
+\]
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+结构 & 覆盖数据量 \\
+\midrule
+12 直接索引 & $12B = 49\text{KB}$ \\
+一级索引 & $1024B \approx 4\text{MB}$ \\
+二级索引 & $1024^2 B \approx 4\text{GB}$ \\
+三级索引 & $1024^3 B \approx 4\text{TB}$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\sechead{三、读第 N 字节要读几次盘}
+
+\par\addvspace{2pt}\noindent\textbf{判定流程}\par
+
+\begin{enumerate}
+
+\item 定位字节号 $n$（题目"第 9876 字节"即偏移 $n$，从 1 计；数据块编号 $b=\lfloor(n-1)/B\rfloor$）。
+
+\item 依次对照 直接段 → 一级段 → 二级段 → 三级段，看 $n$ 落在哪一段。
+
+\item \textbf{段内层数 k = 需读盘次数}：每上一层索引块读 1 次，最终数据块再读 1 次。
+
+\end{enumerate}
+
+\begin{itemize}
+
+\item 直接段：$k=1$（inode 已在内存，直接读数据块）。
+
+\item 一级段：$k=2$（一级索引块 + 数据块）。
+
+\item 二级段：$k=3$；三级段：$k=4$。
+
+\end{itemize}
+
+\par\addvspace{2pt}\noindent\textbf{真题（inode 已在内存）}\par
+
+$B=4\text{KB}$，指针 4B，第 9876 字节与第 543210 字节各读盘几次？
+
+\begin{itemize}
+
+\item $9876 \le 49152$（直接段）→ \textbf{1 次}。
+
+\item $543210 - 49152 = 494058$；一级段容量 $4194304$ 字节，$494058 < 4194304$ → 一级段 → \textbf{2 次}。
+
+\item 答案 \textbf{B（1, 2）}。
+
+\end{itemize}
+
+\sechead{四、易错点}
+
+\warnline{直接段读盘次数是 1 不是 0——inode 在内存省掉的是读 inode 那一次，数据块本身仍要读。}
+
+\warnline{判断"第 N 字节属于哪段"时，先减掉前面所有段的总字节数再与段容量比，别直接拿 N 比。}
+
+\warnline{簇（分配单位）≠ 块（索引单位），题目给块大小时按块算；簇影响的是磁盘利用率（文件 <1 簇时浪费）。}
+
+\warnline{inode 在磁盘上：题目若说 inode \textbf{不在}内存，总次数 +1（先读 inode 块）。}
+
+\end{document}

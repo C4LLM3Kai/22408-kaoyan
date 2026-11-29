@@ -1,0 +1,91 @@
+\documentclass[11pt,a4paper]{ctexart}
+\input{/Users/shaoyikai/Desktop/考研/22408-notes-skill/assets/note-preamble.tex}
+\renewcommand{\NoteFooter}{22408 408 操作系统 · PV 操作大题}
+\linespread{1.14}
+\begin{document}
+\notetitle{生产者消费者PV操作}{408}{操作系统·进程同步}
+\sechead{一、P/V 操作与三个信号量}
+
+\begin{itemize}
+
+\item \textbf{P 操作（wait）}：$s=s-1$，若 $s<0$ 进程阻塞（申请资源）；\textbf{V 操作（signal）}：$s=s+1$，若 $s\le 0$ 唤醒一个阻塞进程（释放资源）。
+
+\item 互斥信号量初值恒为 \textbf{1}；同步信号量初值 = \textbf{资源上限}（n 个空格 → empty = n）。
+
+\end{itemize}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+信号量 & 角色 & 含义 & 初值 \\
+\midrule
+\texttt{mutex} & 互斥 & 互斥访问缓冲区 & 1 \\
+\texttt{empty} & 同步 & 空格数 & n \\
+\texttt{full} & 同步 & 产品数 & 0 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\notebox{口诀：生产者盯 \textbf{empty}、消费者盯 \textbf{full}，两者都抢 \textbf{mutex}（保护临界区）。}
+
+\sechead{二、标准伪代码（n 格循环队列 buffer[n]）}
+
+\begin{codebox}
+void Producer() {
+    while (TRUE) {
+        生产出一个产品;
+        P(empty);            /* 无空格则阻塞 */
+        P(mutex);            /* 进临界区 */
+        放入 buffer[rear]; rear = (rear + 1) % n;
+        V(mutex);            /* 出临界区 */
+        V(full);             /* 产品数 +1，唤醒消费者 */
+    }
+}
+void Consumer() {
+    while (TRUE) {
+        P(full);             /* 无产品则阻塞 */
+        P(mutex);            /* 进临界区 */
+        取出 buffer[front]; front = (front + 1) % n;
+        V(mutex);            /* 出临界区 */
+        V(empty);            /* 空格数 +1，唤醒生产者 */
+        消费该产品;
+    }
+}
+\end{codebox}
+
+\sechead{三、顺序规则（必考）}
+
+\begin{itemize}
+
+\item \textbf{P 顺序固定}：先 P(同步量)、后 P(mutex)。若先 P(mutex)：n=1 且缓冲区满时，生产者占着 mutex 阻塞在 P(empty)，消费者的 P(mutex) 也被卡 → \textbf{死锁}。
+
+\item \textbf{V 顺序}：V 不阻塞，两种顺序都对；惯例写 V(mutex) 在前、V(同步量) 在后。
+
+\item \textbf{n=1 特例}：缓冲区只有 1 格时，empty 与 full 已完全串行化两类进程，\textbf{mutex 可省略}。
+
+\end{itemize}
+
+\sechead{四、六步解题法}
+
+\begin{enumerate}
+
+\item 找\textbf{进程数}与\textbf{资源数}；2. 找同步关系与需互斥的\textbf{临界区}；3. 定义互斥/同步信号量（写清初值）；4. 写伪代码；5. 查 PV 成对、查死锁（mutex 放中间：P(sync) P(mutex) … V(mutex) V(sync)）；6. 模拟一遍查遗漏。
+
+\end{enumerate}
+
+\begin{codebox}
+/* 模板1 互斥临界区 */  void A() { P(mutex); 操作; V(mutex); }
+/* 模板2 先A后B同步（s 初值0） */  A(){ 操作; V(s);}   B(){ P(s); 操作;}
+\end{codebox}
+
+\warnline{易错点}
+
+\begin{itemize}
+
+\item 初值写反最常见：empty = n、full = 0、mutex = 1；P 顺序不可换（同步量在前）。
+
+\item 多个生产者/消费者伪代码原样不变，mutex 自动保临界区安全；循环队列下标别忘 \texttt{\% n}，每个 P 必有对应 V。
+
+\end{itemize}
+
+\end{document}

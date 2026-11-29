@@ -1,0 +1,80 @@
+\documentclass[11pt,a4paper]{ctexart}
+\input{/Users/shaoyikai/Desktop/考研/22408-notes-skill/assets/note-preamble.tex}
+\renewcommand{\NoteFooter}{22408 一页纸笔记 · 408}
+\linespread{1.14}
+\begin{document}
+\notetitle{无符号数下溢回绕}{408}{计算机组成·无符号数运算与溢出}
+\sechead{一、结论（必背）}
+
+\notebox{无符号 $w$ 位数 $n=0$ 时，$n-1 = 2^{w}-1$，即全 1。8 位 = 255；16 位 = 65535；32 位 = 4294967295（$\mathrm{0xFFFFFFFF}$）。}
+
+\warnline{无符号数\textbf{不报错、不越界}：$w$ 位硬件做\textbf{模 $2^w$} 运算，借位越出最高位后直接丢弃，结果自动"回绕"到最大值。}
+
+\sechead{二、原理：模 $2^w$ 算术}
+
+\[
+0 - 1 \equiv -1 \equiv 2^{w}-1 \pmod{2^{w}}
+\]
+
+\begin{itemize}
+
+\item 减 1 的二进制本质是\textbf{全 0 减 1 的连锁借位}，8 位逐位演示（减数只有最低位是 1）：
+
+\end{itemize}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+位 & 过程 & 结果 \\
+\midrule
+第 0 位 & 0−1 不够，向第 1 位借 1：$10_2-1=1$，借位传上去 & 1 \\
+第 1\textasciitilde{}6 位 & 本是 0，被借走变 −1，再向高位借：$10-1=1$，连锁传递 & 全 1 \\
+第 7 位（最高） & 写 1 后，再借的 1 \textbf{越出 8 位边界被丢弃} & 1 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\[
+\underbrace{0000\ 0000}_{0} - \underbrace{0000\ 0001}_{1} = \underbrace{1111\ 1111}_{\mathrm{FF}\,\mathrm{H}}
+\]
+
+\notebox{丢弃最高位 = 对 $2^w$ 取模，即回绕的硬件实现。直观理解：无符号 $w$ 位像\textbf{模 $2^w$ 的表盘}（0 到 $2^w{-}1$ 首尾相接），"0 的前一个数" 绕回另一端最大值，正如 12 点表盘上"12 点的上一小时"是 11 点。}
+
+\sechead{三、C 语言中的体现}
+
+\begin{itemize}
+
+\item \texttt{unsigned int n = 0; n - 1} 在 32 位平台输出 \textbf{4294967295}；C 标准规定无符号结果模 $2^{32}$，行为\textbf{良定义}。
+
+\item 位级等价：\texttt{0u - 1} ≡ \texttt{\textasciitilde{}0u} ≡ \texttt{(unsigned)-1} ≡ \texttt{UINT\_MAX}；减法 = 加补码：$0-1 = 0 + [-1]_{\text{补}}$，而 $-1$ 的 32 位补码恰是全 1。
+
+\item 陷阱：unsigned 变量 \texttt{while(i--)}、\texttt{for(i=0; i--; )} \textbf{永不为 0}，死循环。
+
+\end{itemize}
+
+\sechead{四、与有符号溢出对比}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+对比项 & 无符号（模 $2^w$） & 有符号（补码） \\
+\midrule
+数学模型 & 良定义 & C 中为\textbf{未定义行为} \\
+硬件标志 & 借位/溢出标志 OV=1，\textbf{无陷阱} & 同号减异号、异号加异号可置 OF \\
+$0-1$ & 回绕 $2^w-1$ & 得 $-1$，正常 \\
+最大值再减 1 & 回绕到 $2^{w-1}$ & 溢出变负（UB） \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\sechead{五、易错点}
+
+\warnline{1. \textbf{无符号与有符号比较}：C 比较时把有符号转无符号——\texttt{unsigned >= 0} 恒真，\texttt{(int)-1 > (unsigned)0} 成立。}
+
+\warnline{2. \texttt{n--} 不会在 0 处停（unsigned），递减循环要防死循环。}
+
+\warnline{3. 题目明说"无符号"时答案是 $2^w-1$（全 1），\textbf{不是} $-1$、也不是 0。}
+
+\warnline{4. 答案必须带位宽：写"全 1"要注明对应值（8 位 255 / 32 位 4294967295）。}
+
+\end{document}

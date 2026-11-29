@@ -1,0 +1,76 @@
+\documentclass[11pt,a4paper]{ctexart}
+\input{/Users/shaoyikai/Desktop/考研/22408-notes-skill/assets/note-preamble.tex}
+\renewcommand{\NoteFooter}{22408 一页纸笔记 · 408}
+\linespread{1.14}
+\begin{document}
+\notetitle{一级目录查找次数}{408}{操作系统·文件管理·目录结构}
+\sechead{一、考点模型}
+
+一级目录 + 线性（顺序）查找：目录表按磁盘块存放，查找需\textbf{逐块读目录表}，命中哪块读到哪块即停。
+
+\notebox{平均读盘次数 = $\frac{1+2+\cdots+n}{n}=\frac{n+1}{2} \approx \frac{n}{2}$，$n$ = 目录表占的块数。}
+
+\par\addvspace{2pt}\noindent\textbf{三步走}\par
+
+\begin{enumerate}
+
+\item \textbf{每块放几个 FCB}：$\frac{\text{盘块大小}}{\text{FCB 大小}}$。
+
+\item \textbf{目录表共 n 块}：$n = \lceil \frac{\text{目录项总数}}{\text{每块 FCB 数}} \rceil$。
+
+\item \textbf{平均次数 ≈ n/2}；命中 FCB 就在最后读的那块里，\textbf{不再额外读}。
+
+\end{enumerate}
+
+\sechead{二、真题演练}
+
+FCB 64B，盘块 1KB，一级目录，3200 个目录项，查找一个文件平均访问磁盘几次？
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+步骤 & 计算 & 结果 \\
+\midrule
+每块 FCB 数 & $1024/64$ & 16 个 \\
+目录表块数 n & $3200/16$ & 200 块 \\
+平均次数 & $\frac{1+2+\cdots+200}{200}$ & $=100.5 \approx \mathbf{100}$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+答案 \textbf{C（100）}。
+
+\sechead{三、变式速查}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+情形 & 平均读盘次数 \\
+\midrule
+一级目录，线性查找 & $n/2$（n 为目录表块数） \\
+二级目录（一级 $n_1$ 块、二级 $n_2$ 块） & $n_1/2 + n_2/2 + 1$ 左右（一级平均 + 二级平均 + 命中后的定位） \\
+FCB 已全部常驻内存（fasten） & \textbf{0}（纯内存查找） \\
+目录用哈希/排序结构 & 接近 1 至 2 次 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\warnline{二级目录“+1”的含义：一级定位到子目录块后，还要读该子目录的目录块（已计入 $n_2$ 平均），若选项口径不同以题干为准，先算块数再对选项。}
+
+\par\addvspace{3pt}\noindent{\color{line}\hrule height 0.4pt}\par\addvspace{3pt}
+
+\sechead{四、记忆锤}
+
+\notebox{“先除再半”：每块 FCB 数 = 块大小 ÷ FCB 大小；总次数 ≈ 总块数的一半。}
+
+\sechead{五、易错点}
+
+\warnline{先算"每块能塞几个 FCB"再算块数，别拿 3200 直接除以块数之类的乱算。}
+
+\warnline{结果 (n+1)/2 = 100.5，选项给 100 时选 100（习惯取 n/2 下取整量级），别因为 0.5 怀疑自己。}
+
+\warnline{"查找一个文件" = 找到其 FCB；\textbf{不}包括再读文件内容的数据块。若问"读出文件第 x 字节"，需另加数据块访问次数。}
+
+\warnline{命中块 = 目录表里的某块，FCB 已随该块读入，无需第 n+1 次访问。}
+
+\end{document}
